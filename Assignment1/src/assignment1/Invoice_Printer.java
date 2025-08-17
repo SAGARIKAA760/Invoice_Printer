@@ -5,7 +5,7 @@ public class Invoice_Printer {
     private double pricePerUnit;
 
     
-    public InvoicePrinter(String itemName, int quantity, double pricePerUnit) {
+    public Invoice_Printer(String itemName, int quantity, double pricePerUnit) {
         this.itemName = itemName;
         this.quantity = quantity;
         this.pricePerUnit = pricePerUnit;
@@ -28,8 +28,8 @@ public class Invoice_Printer {
 
     
     public static void main(String[] args) {
-        InvoicePrinter item1 = new InvoicePrinter("Notebook", 5, 40.50);
-        InvoicePrinter item2 = new InvoicePrinter("Pen", 10, 15.25);
+        Invoice_Printer item1 = new Invoice_Printer("Notebook", 5, 40.50);
+        Invoice_Printer item2 = new Invoice_Printer("Pen", 10, 15.25);
 
         item1.printInvoice();
         item2.printInvoice();
